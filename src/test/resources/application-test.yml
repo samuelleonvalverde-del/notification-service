@@ -1,0 +1,11 @@
+# ========================================
+# TEST CONFIGURATION
+# ========================================
+#
+# NOTA: Toda la configuración para tests se carga desde application-test.properties
+# Este archivo se mantiene SOLO para compatibilidad.
+#
+# Se activa automáticamente cuando se ejecutan tests
+# con @SpringBootTest o @ActiveProfiles("test")
+#
+# ========================================
